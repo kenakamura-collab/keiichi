@@ -1,0 +1,5 @@
+{
+  "name": "フィードバック整理室_v1",
+  "description": "A specialized tool for writers to analyze and strategize against clients with subjective or unclear evaluation criteria using the Gemini API.",
+  "requestFramePermissions": []
+}
